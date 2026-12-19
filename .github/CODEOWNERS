@@ -1,0 +1,7 @@
+# Default owner for all files
+
+* @DrAi5000
+
+# Status page frontend assets
+*.html @DrAi5000
+*.css @DrAi5000
